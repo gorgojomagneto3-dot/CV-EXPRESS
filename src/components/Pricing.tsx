@@ -52,15 +52,15 @@ const Pricing = () => {
               <p className="text-sm text-muted-foreground mb-4 text-center">Métodos de Pago Aceptados</p>
               <div className="flex justify-center gap-6">
                 <div className="text-center">
-                  <div className="w-12 h-12 bg-[#6c1e99] rounded-xl flex items-center justify-center mb-2 mx-auto">
-                    <span className="text-white font-bold text-xl">Y</span>
+                  <div className="w-12 h-12 rounded-xl flex items-center justify-center mb-2 mx-auto overflow-hidden">
+                    <img src="https://images.seeklogo.com/logo-png/39/1/yape-app-logo-png_seeklogo-399697.png" alt="Yape" className="w-full h-full object-contain" />
                   </div>
                   <p className="font-semibold text-foreground text-sm">Yape</p>
                   <p className="text-xs text-muted-foreground">Instantáneo</p>
                 </div>
                 <div className="text-center">
-                  <div className="w-12 h-12 bg-[#00d4aa] rounded-xl flex items-center justify-center mb-2 mx-auto">
-                    <span className="text-white font-bold text-xl">P</span>
+                  <div className="w-12 h-12 rounded-xl flex items-center justify-center mb-2 mx-auto overflow-hidden">
+                    <img src="https://images.seeklogo.com/logo-png/38/1/plin-logo-png_seeklogo-386806.png" alt="Plin" className="w-full h-full object-contain" />
                   </div>
                   <p className="font-semibold text-foreground text-sm">Plin</p>
                   <p className="text-xs text-muted-foreground">Instantáneo</p>
