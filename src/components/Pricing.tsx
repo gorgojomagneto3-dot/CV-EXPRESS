@@ -68,10 +68,12 @@ const Pricing = () => {
               </div>
             </div>
             
-            <Button variant="cta" size="lg" className="w-full group">
-              ¡Quiero mi CV Profesional!
-              <ArrowRight className="ml-2 h-5 w-5 transition-transform group-hover:translate-x-1" />
-            </Button>
+            <a href="https://cv-express.dpovi.me/" target="_blank" rel="noopener noreferrer" className="block">
+              <Button variant="cta" size="lg" className="w-full group">
+                ¡Quiero mi CV Profesional!
+                <ArrowRight className="ml-2 h-5 w-5 transition-transform group-hover:translate-x-1" />
+              </Button>
+            </a>
             
             <p className="text-center text-sm text-muted-foreground mt-4">
               Pago único • Sin cargos ocultos • 100% seguro

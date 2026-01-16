@@ -1,12 +1,12 @@
 import { Button } from "@/components/ui/button";
+import Logo from "@/components/Logo";
 
 const Navbar = () => {
   return (
     <nav className="sticky top-0 z-50 bg-background/95 backdrop-blur-sm border-b border-border">
       <div className="container mx-auto px-4 h-16 flex items-center justify-between">
-        <a href="#" className="flex items-center gap-1 text-2xl font-bold">
-          <span className="text-primary">CV</span>
-          <span className="text-success">Express</span>
+        <a href="#" className="flex items-center">
+          <Logo className="h-10 w-auto" />
         </a>
         
         <div className="hidden md:flex items-center gap-8">
@@ -21,9 +21,11 @@ const Navbar = () => {
           </a>
         </div>
 
-        <Button variant="cta" size="sm">
-          Crear CV
-        </Button>
+        <a href="https://cv-express.dpovi.me/" target="_blank" rel="noopener noreferrer">
+          <Button variant="cta" size="sm">
+            Crear CV
+          </Button>
+        </a>
       </div>
     </nav>
   );

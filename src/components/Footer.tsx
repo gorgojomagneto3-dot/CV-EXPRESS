@@ -1,11 +1,12 @@
+import Logo from "@/components/Logo";
+
 const Footer = () => {
   return (
     <footer className="bg-primary py-12">
       <div className="container mx-auto px-4">
         <div className="text-center space-y-6">
-          <div className="flex items-center justify-center gap-1 text-2xl font-bold">
-            <span className="text-primary-foreground">CV</span>
-            <span className="text-success">Express</span>
+          <div className="flex items-center justify-center">
+            <Logo className="h-12 w-auto" />
           </div>
           
           <p className="text-primary-foreground/80 text-lg">

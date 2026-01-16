@@ -37,10 +37,12 @@ const Hero = () => {
             </div>
             
             <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4">
-              <Button variant="hero" size="lg" className="group">
-                Empezar a Crear mi CV
-                <ArrowRight className="ml-2 h-5 w-5 transition-transform group-hover:translate-x-1" />
-              </Button>
+              <a href="https://cv-express.dpovi.me/" target="_blank" rel="noopener noreferrer">
+                <Button variant="hero" size="lg" className="group">
+                  Empezar a Crear mi CV
+                  <ArrowRight className="ml-2 h-5 w-5 transition-transform group-hover:translate-x-1" />
+                </Button>
+              </a>
               <p className="text-primary-foreground/70 text-sm">
                 Pago seguro con Yape o Plin
               </p>
